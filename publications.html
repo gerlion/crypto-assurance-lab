@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="publications">
+<div id="header"></div>
+<main>
+  <div class="page-head"><div class="wrap"><h1>Publications</h1><p>Peer-reviewed papers, preprints and edited volumes, most recent first.</p></div></div>
+  <section style="padding-top:0"><div class="wrap">
+    <div class="pub-tools">
+      <input type="search" id="q" placeholder="Search title, author or venue…" aria-label="Search publications">
+      <div class="seg" role="group" aria-label="Filter by type">
+        <button data-type="all" class="on">All</button><button data-type="peer">Peer-reviewed</button><button data-type="preprint">Preprints</button><button data-type="edited">Edited</button>
+      </div>
+      <select id="year" aria-label="Filter by year"></select>
+    </div>
+    <p class="pub-count" id="pub-count"></p>
+    <div id="pubs"></div>
+  </div></section>
+</main>
+<div id="footer"></div>
+<script src="data/site.js"></script>
+<script src="data/updates.js"></script>
+<script src="data/people.js"></script>
+<script src="data/publications.js"></script>
+<script src="data/extra-publications.js"></script>
+<script src="data/research.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
